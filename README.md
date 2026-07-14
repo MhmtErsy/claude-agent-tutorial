@@ -99,6 +99,19 @@ the rest of your project.
   folder to contain file operations.
 - **`system_prompt`** — set the agent's role, rules, and durable instructions.
 
+## RAG — retrieval-augmented generation
+
+Once the agent basics click, continue with [`rag/`](rag/): a four-step path from
+**embeddings → naive RAG → a vector database → agentic RAG**, in the same
+run-it-and-see style. See [`rag/README.md`](rag/README.md).
+
+```bash
+python rag/01_embeddings_intuition.py
+python rag/02_naive_rag.py
+python rag/03_vector_db.py
+python rag/04_agentic_rag.py
+```
+
 ## Next steps
 
 - Subagents — delegate parts of a task to specialized child agents.

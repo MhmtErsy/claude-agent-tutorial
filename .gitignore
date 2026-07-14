@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .env
 workspace/
+chroma_db/
+rag/chroma_db/
